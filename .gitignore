@@ -1,0 +1,12 @@
+# Cloned third-party repo & large model weights (>100 MB)
+PaddleOCR/
+weights/*.pt
+weights/*.onnx
+
+# Virtual environments & macOS/Python artifacts
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+debug_crop_*.jpg
